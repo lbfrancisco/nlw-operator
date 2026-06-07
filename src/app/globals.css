@@ -1,0 +1,38 @@
+@import "tailwindcss";
+
+/*
+ * Design system tokens — sourced from pencil/devroast.pen (Dark theme).
+ * Exposed as Tailwind v4 theme variables so they become utilities, e.g.
+ * `--color-accent-green` -> `bg-accent-green` / `text-accent-green`.
+ */
+@theme {
+  /* Fonts (wired to next/font in app/layout.tsx) */
+  --font-mono:
+    var(--font-jetbrains-mono), ui-monospace, "SFMono-Regular", monospace;
+  --font-sans: var(--font-geist), ui-sans-serif, system-ui, sans-serif;
+
+  /* Surfaces */
+  --color-background: #0a0a0a;
+  --color-surface: #0f0f0f;
+  --color-elevated: #1a1a1a;
+  --color-input: #111111;
+
+  /* Borders & focus ring */
+  --color-border: #2a2a2a;
+  --color-border-subtle: #252525;
+  --color-ring: #10b981;
+
+  /* Text */
+  --color-foreground: #fafafa;
+  --color-muted-foreground: #6b7280;
+  --color-subtle-foreground: #4b5563;
+
+  /* Accents */
+  --color-accent-green: #10b981;
+  --color-accent-amber: #f59e0b;
+  --color-accent-cyan: #06b6d4;
+  --color-accent-red: #ef4444;
+
+  /* Radii */
+  --radius-md: 6px;
+}

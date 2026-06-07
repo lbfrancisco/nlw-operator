@@ -1,0 +1,26 @@
+.code :global(pre.shiki) {
+  margin: 0;
+  padding: 0;
+}
+
+/* Render each highlighted line as a grid row so line numbers can sit in a gutter. */
+.code :global(code) {
+  display: grid;
+  counter-reset: line;
+}
+
+.code :global(.line) {
+  min-height: 1lh;
+}
+
+/* Line-number gutter via CSS counters — keeps the component server-only. */
+.lineNumbers :global(.line)::before {
+  counter-increment: line;
+  content: counter(line);
+  display: inline-block;
+  width: 1.5rem;
+  margin-right: 1.25rem;
+  text-align: right;
+  color: var(--color-subtle-foreground);
+  user-select: none;
+}
