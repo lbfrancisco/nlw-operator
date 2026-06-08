@@ -6,9 +6,9 @@ import { tv } from "tailwind-variants";
 
 const switchRoot = tv({
   base: [
-    "relative inline-flex h-[22px] w-10 shrink-0 cursor-pointer items-center rounded-full p-[3px]",
+    "relative inline-flex h-5.5 w-10 shrink-0 cursor-pointer items-center rounded-full p-0.75",
     "bg-border transition-colors outline-none",
-    "data-[checked]:bg-accent-green",
+    "data-checked:bg-accent-green",
     "focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 focus-visible:ring-offset-background",
     "data-disabled:cursor-not-allowed data-disabled:opacity-50",
   ],
@@ -18,7 +18,7 @@ const switchThumb = tv({
   base: [
     "size-4 rounded-full bg-muted-foreground",
     "transition-[transform,background-color]",
-    "data-[checked]:translate-x-[18px] data-[checked]:bg-background",
+    "data-checked:translate-x-4.5 data-checked:bg-background",
   ],
 });
 
